@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/1-CRYPTO/">
+    <Project Path="CRYPTO/CRYPTO.csproj" />
+    <Project Path="TEST_CRYPTO/TEST_CRYPTO.csproj" />
+  </Folder>
+  <Folder Name="/2-BDD/" />
+  <Folder Name="/2-BDD/2-2-SQLITE/">
+    <Project Path="LIB_BDD_SQLITE/LIB_BDD_SQLITE.csproj" Id="39002877-90be-4eed-901f-b7d2b0ea6ead" />
+    <Project Path="TEST_BDD_SQLITE/TEST_BDD_SQLITE.csproj" Id="52e1f9f7-866b-45db-894b-b25d9fb9da19" />
+  </Folder>
+  <Folder Name="/2-BDD/2.1-JSON/">
+    <Project Path="LIB_BDD_LOGIN_JSON/LIB_BDD_LOGIN_JSON.csproj" />
+    <Project Path="TEST_LIB_BDD_LOGIN_JSON/TEST_LIB_BDD_LOGIN_JSON.csproj" />
+  </Folder>
+  <Folder Name="/3-IHM/" />
+  <Folder Name="/3-IHM/3.1-WPF/">
+    <Project Path="IHM-LOGIN/IHM-LOGIN.csproj" Id="df2acf8f-8d24-4caa-9307-d393847c173f" />
+  </Folder>
+  <Folder Name="/3-IHM/3.1-WPF/LIB_WPF_LOGIN/">
+    <Project Path="LIB_WPF_BOITE_LOGIN/LIB_WPF_BOITE_LOGIN.csproj" Id="3cb42bb5-66ae-4130-b813-12339570f690" />
+    <Project Path="TEST_LIB_WPF_LOGIN/TEST_LIB_WPF_LOGIN.csproj" Id="b6728bd5-d8f8-49c4-ac4a-c28139db05e1" />
+  </Folder>
+</Solution>

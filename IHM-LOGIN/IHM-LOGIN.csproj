@@ -1,0 +1,52 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>IHM_LOGIN</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="RESSOURCES\Login.ico" />
+    <None Remove="RESSOURCES\Mail.png" />
+    <None Remove="RESSOURCES\Menu.png" />
+    <None Remove="RESSOURCES\Microchip.png" />
+    <None Remove="RESSOURCES\Person.ico" />
+    <None Remove="RESSOURCES\Stopwatch.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="RESSOURCES\Login.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="RESSOURCES\Logout_Rounded.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="RESSOURCES\Mail.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="RESSOURCES\Menu.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="RESSOURCES\Microchip.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="RESSOURCES\Password_Key.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="RESSOURCES\Person.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="RESSOURCES\Stopwatch.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LIB_WPF_BOITE_LOGIN\LIB_WPF_BOITE_LOGIN.csproj" />
+  </ItemGroup>
+
+</Project>

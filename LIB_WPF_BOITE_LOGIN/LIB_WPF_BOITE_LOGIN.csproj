@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="RESSOURCES\Password_Key.ico" />
+    <None Remove="RESSOURCES\Person.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="RESSOURCES\Password_Key.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="RESSOURCES\Person.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LIB_BDD_LOGIN_JSON\LIB_BDD_LOGIN_JSON.csproj" />
+  </ItemGroup>
+
+</Project>
