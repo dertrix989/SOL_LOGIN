@@ -80,6 +80,7 @@ namespace LIB_BDD_SQLITE
             var Trouve = Base.QueryFirstOrDefault<COMPTE>(SQL, new { USERNAME = P_Username });
 
 
+
             if (Trouve == null)
             {
 
