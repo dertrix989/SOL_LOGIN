@@ -21,6 +21,7 @@ public partial class CADRE : Window
 
     COMPTE_DTO Compte_Actuel;
     bool Menu_Ouvert = false;
+    public BDD_SQLITE Bdd;
 
     public CADRE()
     {
@@ -28,7 +29,9 @@ public partial class CADRE : Window
 
         // --- la première fois, juste pour créer une base avec deux utilisateurs
 
-        var Bdd = new BDD_SQLITE();
+        Bdd = new BDD_SQLITE();
+
+        
         Bdd.Ajoute_Compte("Admin", "Admin123!", 500);
         Bdd.Ajoute_Compte("Guest", "", 0);
 
@@ -59,6 +62,8 @@ public partial class CADRE : Window
             BTN_CPU.Visibility = Visibility.Hidden;
             BTN_CLOCK.Visibility = Visibility.Hidden;
             BTN_MAIL.Visibility = Visibility.Hidden;
+            BTN_AJOUTER_COMPTE.Visibility = Visibility.Hidden;
+            BTN_SUPPRIMER_COMPTE.Visibility = Visibility.Hidden;
             Fermer_Menu();
         }
         else {
@@ -66,8 +71,12 @@ public partial class CADRE : Window
             BTN_CLOCK.Visibility = Visibility.Visible;
             if (Compte_Actuel.Role == 500) { //Admin
                 BTN_MAIL.Visibility = Visibility.Visible;
+                BTN_AJOUTER_COMPTE.Visibility = Visibility.Visible;
+                BTN_SUPPRIMER_COMPTE.Visibility = Visibility.Visible;
             } else {
                 BTN_MAIL.Visibility = Visibility.Hidden;
+                BTN_AJOUTER_COMPTE.Visibility = Visibility.Hidden;
+                BTN_SUPPRIMER_COMPTE.Visibility = Visibility.Hidden;
             }
         }
 
@@ -157,7 +166,7 @@ public partial class CADRE : Window
 
     private void BTN_SUPPRIMER_COMPTE_Click(object sender, RoutedEventArgs e)
     {
-        Zone_Application.Content = new CTRL.CTRL_SUPPR();
+        Zone_Application.Content = new CTRL.CTRL_SUPPR(this);
     }
 
     private void BTN_AJOUTER_COMPTE_Click(object sender, RoutedEventArgs e)
