@@ -9,5 +9,11 @@ internal class Program
     {
         BDD_SQLITE Base = new BDD_SQLITE();
 
+
+        var compte = Base.Cherche_Compte("Toto");
+
+
+
+        Console.WriteLine(compte.Password);
     }
 }

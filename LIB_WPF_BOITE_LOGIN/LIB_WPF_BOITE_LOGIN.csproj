@@ -23,6 +23,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\LIB_BDD_LOGIN_JSON\LIB_BDD_LOGIN_JSON.csproj" />
+    <ProjectReference Include="..\LIB_BDD_SQLITE\LIB_BDD_SQLITE.csproj" />
   </ItemGroup>
 
 </Project>

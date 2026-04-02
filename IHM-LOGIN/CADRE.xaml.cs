@@ -1,5 +1,4 @@
-﻿using LIB_BDD_LOGIN_JSON;
-
+﻿using LIB_BDD_SQLITE;
 using LIB_WPF_BOITE_LOGIN;
 
 using System.Text;
@@ -29,7 +28,7 @@ public partial class CADRE : Window
 
         // --- la première fois, juste pour créer une base avec deux utilisateurs
 
-        var Bdd = new BDD_LOGIN_JSON();
+        var Bdd = new BDD_SQLITE();
         Bdd.Ajoute_Compte("Admin", "Admin123!", 500);
         Bdd.Ajoute_Compte("Guest", "", 0);
 

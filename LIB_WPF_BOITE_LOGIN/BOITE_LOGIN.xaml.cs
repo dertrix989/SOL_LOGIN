@@ -1,5 +1,4 @@
-﻿using LIB_BDD_LOGIN_JSON;
-
+﻿using LIB_BDD_SQLITE;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -20,14 +19,14 @@ public partial class BOITE_LOGIN : Window
 {
 
 
-    BDD_LOGIN_JSON _Base_Login;
-
+   BDD_SQLITE Base_Login;
+    
     public COMPTE_DTO Compte_Authentifie { get; set; }
 
     public BOITE_LOGIN()
     {
         InitializeComponent();
-        _Base_Login = new BDD_LOGIN_JSON();
+        Base_Login = new BDD_SQLITE();
         Btn_Connexion.IsEnabled = false;
         LBL_Information.Content = "";
         TBX_Username.Text = "Guest";
@@ -37,7 +36,7 @@ public partial class BOITE_LOGIN : Window
     {
         var Username = TBX_Username.Text;
         var Password = TBX_Password.Password;
-        Compte_Authentifie = _Base_Login.Login(Username, Password);
+        Compte_Authentifie = Base_Login.Login(Username, Password);
         if (Compte_Authentifie != null) Close();
         else LBL_Information.Content = "Impossible d'ouvrir la session";
     }

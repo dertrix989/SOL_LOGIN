@@ -46,6 +46,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\LIB_BDD_SQLITE\LIB_BDD_SQLITE.csproj" />
     <ProjectReference Include="..\LIB_WPF_BOITE_LOGIN\LIB_WPF_BOITE_LOGIN.csproj" />
   </ItemGroup>
 
