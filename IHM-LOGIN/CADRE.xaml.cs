@@ -154,6 +154,16 @@ public partial class CADRE : Window
     {
         Zone_Application.Content = new CTRL.CTRL_CPU();
     }
+
+    private void BTN_SUPPRIMER_COMPTE_Click(object sender, RoutedEventArgs e)
+    {
+        Zone_Application.Content = new CTRL.CTRL_SUPPR();
+    }
+
+    private void BTN_AJOUTER_COMPTE_Click(object sender, RoutedEventArgs e)
+    {
+        Zone_Application.Content = new CTRL.CTRL_ADD();
+    }
     //----------------------
 
 }

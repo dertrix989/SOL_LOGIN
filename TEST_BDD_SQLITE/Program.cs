@@ -10,10 +10,18 @@ internal class Program
         BDD_SQLITE Base = new BDD_SQLITE();
 
 
-        var compte = Base.Cherche_Compte("Toto");
+
+        var comptes = Base.Get_All_Comptes();
+
+        foreach (var compte in comptes)
+        {
+            Console.WriteLine(compte.Username);
+
+        }
 
 
 
-        Console.WriteLine(compte.Password);
+
+
     }
 }

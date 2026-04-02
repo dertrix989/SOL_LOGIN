@@ -174,6 +174,29 @@ namespace LIB_BDD_SQLITE
         }
 
 
+        public List<COMPTE_DTO> Get_All_Comptes()
+        {
+            List<COMPTE_DTO> comptes_retournes = new List<COMPTE_DTO>();
+
+            string SQL = "SELECT * FROM COMPTES";
+
+            using var Base = new SqliteConnection(Chaine_Connexion);
+
+            var comptes = Base.Query<COMPTE>(SQL);
+
+            foreach (var compte in comptes)
+            {
+                comptes_retournes.Add(new COMPTE_DTO() { Id = Guid.Parse(compte.Id), 
+                Role = compte.Role, Username = compte.Username });
+
+            }
+
+            return comptes_retournes;
+
+
+        }
+
+
 
     }
 }

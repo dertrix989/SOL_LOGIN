@@ -74,6 +74,30 @@
                     </StackPanel>
                 </Button>
 
+                <Button x:Name="BTN_AJOUTER_COMPTE"    
+                        Click="BTN_AJOUTER_COMPTE_Click"
+                    Margin="5" 
+                    Background="#FF1C56B5"
+                    HorizontalContentAlignment="Stretch"
+                    Foreground="White">
+                    <StackPanel Orientation="Horizontal"  HorizontalAlignment="Left">
+                        <Image Source="/RESSOURCES/Mail.png" Width="30" Margin="10,0"/>
+                        <TextBlock Text="Add"/>
+                    </StackPanel>
+                </Button>
+
+                <Button x:Name="BTN_SUPPRIMER_COMPTE"    
+                        Click="BTN_SUPPRIMER_COMPTE_Click"
+                    Margin="5" 
+                    Background="#FF1C56B5"
+                    HorizontalContentAlignment="Stretch"
+                    Foreground="White">
+                    <StackPanel Orientation="Horizontal"  HorizontalAlignment="Left">
+                        <Image Source="/RESSOURCES/Mail.png" Width="30" Margin="10,0"/>
+                        <TextBlock Text="Suppr"/>
+                    </StackPanel>
+                </Button>
+
             </StackPanel>
         </Border>
        
